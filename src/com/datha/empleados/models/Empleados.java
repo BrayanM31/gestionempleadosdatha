@@ -4,7 +4,7 @@ package com.datha.empleados.models;
  * Para las respectivas pruebas, usaremos una clase abstracta base que representa un empleado random.
  * Aqui se implementa el encapsulamiento y define la relacion para clases hijas.
  */
-public abstract class Empleado {
+public abstract class Empleados {
     
     // Atributos privados para el encapsulamiento
     private final String nombre; 
@@ -20,7 +20,7 @@ public abstract class Empleado {
      * @param salarioBase El salario base del empleado
      * @throws IllegalArgumentException validaciones de los parametros anteriores.
      */
-    public Empleado(String nombre, String apellido, String id, double salarioBase) {
+    public Empleados(String nombre, String apellido, String id, double salarioBase) {
        
         // Validaciones para garantizar integridad de datos
        
@@ -71,7 +71,7 @@ public abstract class Empleado {
     /**
      * Método abstracto que debe ser implementado por cada tipo de empleado.
      * Cada subclase define su propia lógica de cálculo del negocio.
-     * @return El salario calculado según el tipo de empleado registrado
+     * @return El salario calculado según el tipo de empleado registrado 
      */
     public abstract double calcularSalario();
     
