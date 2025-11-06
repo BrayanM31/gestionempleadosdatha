@@ -15,7 +15,7 @@ public class main {
     public static void main(String[] args) {
         
         System.out.println("╔════════════════════════════════════════════╗");
-        System.out.println("║  Sistema de Gestión de Empleados - Datha+  ║");
+        System.out.println("║  Sistema de Gestión de Empleados - Datha+  ║"); //Una mejor presentacion :D
         System.out.println("╚════════════════════════════════════════════╝\n");
         
         // Creación de empleados de la clase empleadosTiempoCompleto
