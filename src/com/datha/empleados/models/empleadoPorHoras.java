@@ -69,7 +69,7 @@ public class empleadoPorHoras extends Empleados {
     }
     
     /**
-     * Sobrescribe el método para mostrar información adicional específica.
+     * Sobrescribe el método para mostrar información adicional específica SI SE LO REQUIERE
      */
     @Override
     public void mostrarInformacion() {

@@ -8,8 +8,7 @@ import java.util.ArrayList;
 import java.util.List;
 
 /**
- * Clase principal que demuestra el uso de polimorfismo y POO
- * en el sistema de gestión de empleados.
+ * Aqui el sistema de gestión de empleados UwU
  */
 public class main {
     
@@ -19,7 +18,7 @@ public class main {
         System.out.println("║  Sistema de Gestión de Empleados - Datha+  ║");
         System.out.println("╚════════════════════════════════════════════╝\n");
         
-        // Creación de empleados de tiempo completo
+        // Creación de empleados de la clase empleadosTiempoCompleto
         empleadoTiempoCompleto emp1 = new empleadoTiempoCompleto(
             "Juan", 
             "Pérez", 
@@ -34,9 +33,9 @@ public class main {
             2000.00
         );
         
-        // Creación de empleados por horas
+        // de la clase empleadoPorHoras
         empleadoPorHoras emp3 = new empleadoPorHoras(
-            "Carlos", 
+            "Brayan", 
             "Rodríguez", 
             "EMP003", 
             0.00,  // Salario base
@@ -53,22 +52,22 @@ public class main {
             15.00
         );
         
-        // Demostración de polimorfismo usando una lista de tipo Empleados
+        // Usamos list para manejar todos los empleados para el polimorfismo y se respectiva demostración.
         List<Empleados> listaEmpleados = new ArrayList<>();
         listaEmpleados.add(emp1);
         listaEmpleados.add(emp2);
         listaEmpleados.add(emp3);
         listaEmpleados.add(emp4);
         
-        // Mostrar información de todos los empleados usando polimorfismo
-        System.out.println("📋 INFORMACIÓN DE TODOS LOS EMPLEADOS:\n");
+        // Mostrar información de todos los empleados
+        System.out.println("INFORMACIÓN DE TODOS LOS EMPLEADOS:\n");
         for (Empleados empleado : listaEmpleados) {
             empleado.mostrarInformacion();
             System.out.println();
         }
         
         // Cálculos y estadísticas
-        System.out.println("\n📊 ESTADÍSTICAS GENERALES:\n");
+        System.out.println("\n ESTADÍSTICAS GENERALES DE LOS EMPLEADOS:\n");
         double totalNomina = 0;
         int totalEmpleados = listaEmpleados.size();
         
@@ -83,7 +82,7 @@ public class main {
         System.out.println("Promedio salarial: $" + String.format("%.2f", promedioSalarial));
         
         // Demostración adicional de encapsulamiento
-        System.out.println("\n🔧 DEMOSTRACIÓN DE ENCAPSULAMIENTO:");
+        System.out.println("\n🔧 DEMOSTRACIÓN DEL ENCAPSULAMIENTO (VER APARTE....):");
         System.out.println("\nModificando salario base de " + emp1.getNombre() + "...");
         emp1.setSalarioBase(1800.00);
         System.out.println("Nuevo salario calculado: $" + String.format("%.2f", emp1.calcularSalario()));
@@ -92,6 +91,6 @@ public class main {
         emp3.setHorasTrabajadas(180);
         System.out.println("Nuevo salario calculado: $" + String.format("%.2f", emp3.calcularSalario()));
         
-        System.out.println("\n✅ Programa finalizado exitosamente");
+        System.out.println("\n✅Finn");
     }
 }
